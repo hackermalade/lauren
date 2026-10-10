@@ -2,7 +2,8 @@
 
 A reverse engineering and security testing workbench for Windows.
 
-**Proprietary software. All rights reserved.**
+**Commercial product. All rights reserved.**
+**Currently in development — licensing not yet active.**
 
 ---
 
@@ -75,33 +76,47 @@ to test.
 - Administrator privileges for driver loading, raw socket
   operations, and minidump reading
 
-No installation required. Lauren runs from the provided executable.
-
 ---
 
-## Getting started
+## Installation
 
-1. Extract the package to any folder.
-2. Run `Lauren.exe`.
-3. Accept the elevation prompt on first launch — several features
+Lauren ships as a Windows installer.
+
+1. Run `LaurenSetup.exe`.
+2. Follow the installer prompts. Default install location:
+   `C:\Program Files\Lauren\`
+3. Launch Lauren from the Start Menu shortcut or the desktop icon.
+4. Accept the elevation prompt on first launch — several features
    require administrator access.
 
 If you skip elevation, Lauren still launches and all non-privileged
 features work normally.
 
+To uninstall: Control Panel → Programs → Uninstall a program →
+Lauren.
+
 ---
 
 ## Licensing
 
-Lauren is licensed, not sold.
+**Licensing is not yet active during the development period.**
 
-Each licence key authorises use on the number of machines specified
-at purchase. Keys are validated on launch and require an internet
-connection on first use.
+Once the product reaches release, use will require a licence key.
+Keys will be validated on launch and will require an internet
+connection on first activation.
 
-To obtain a licence or for enterprise pricing:
+Planned tiers at launch:
 
-**Contact:** [your email here]
+- **Personal** — single machine, individual use
+- **Team** — up to 10 machines, shared within one organisation
+- **Enterprise** — unlimited machines, priority support, custom terms
+
+Pricing will be published at release.
+
+For early access, development updates, or to register interest in a
+licence:
+
+**Contact:** hackermalademental@gmail.com
 
 ---
 
@@ -109,7 +124,7 @@ To obtain a licence or for enterprise pricing:
 
 For bug reports, feature requests, or technical support:
 
-**Contact:** [your email here]
+**Contact:** hackermalademental@gmail.com
 
 Include the version number from the About dialog and any relevant
 output from the integrated terminal.
